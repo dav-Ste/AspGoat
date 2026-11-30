@@ -1,0 +1,16 @@
+{
+  "schema": "dnsa-framework-upgrade-v1",
+  "sourceSha": "89c8ea3f58283003f0eebf66d300f9567f634e2ac5ec4cecf4ce1cdc0b73f0bd",
+  "approvalPolicy": "remediation-approval-v2",
+  "plan": {
+    "ecosystem": ".NET",
+    "packageId": "TargetFramework",
+    "fromVersion": "8.0",
+    "toVersion": "10.0",
+    "manifestPath": "AspGoat.csproj",
+    "advisoryId": "DOTNET-EOL-8-0"
+  },
+  "files": {
+    "AspGoat.csproj": "89c8ea3f58283003f0eebf66d300f9567f634e2ac5ec4cecf4ce1cdc0b73f0bd"
+  }
+}
